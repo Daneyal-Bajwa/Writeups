@@ -5,7 +5,7 @@ Crack the password to get the flag.
 
 **CTF Year:** 2022.
 
-<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/brief.png" alt="Assignment description provided by the challenge" width="600" align="center">
+<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/brief.png" alt="Assignment description provided by the challenge" width="800" align="center">
 
 ###### Figure 1 – Assignment description provided by the challenge
 
@@ -17,7 +17,7 @@ We are provided a password checker and must crack it to acquire the password. Th
 
 In Part 1 & 2 we are introduced to inspecting files and decrypting the flag upon providing the correct password. Part 3 introduced hashing to verify the key, Part 4 required python skills to iterate through a list of possible 100 passwords provided in the program. Part 5 is the culmination of these skills and provided the possible passwords in a separate txt file, and so we need to follow a similar format of problem solving.  
 
-<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/terminal.png" alt="Online terminal provided for challenges" width="800" align="center">
+<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/terminal.png" alt="Online terminal provided for challenges" width="600" align="center">
 
 ###### Figure 2 – Online terminal provided by Cylab Security Academy for challenge solving purposes
 We begin by downloading all the files via **wget** in the online terminal provided by Cylab. The files include the follwing: 
@@ -44,19 +44,19 @@ The hashing function uses **MD5** (Message-Digest Algorithm 5).
 
 The final function verifies the password, by comparing inputted password's hash to the one in the directory. If the hashes match, the inputted password is the key used to decrypt the flag.
 
-<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/open_file.png" alt="Loading dictionary.txt in the program" width="400" align="center">
+<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/open_file.png" alt="Loading dictionary.txt in the program" width="300" align="center">
 
 ###### Figure 4 - Loading dictionary.txt in the program
  
 We begin by opening 'dictionary.txt' in the program and converting its contents into a list.
 
-<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/pwd_list.png" alt="Function iterating through the passwords" width="600" align="center">
+<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/pwd_list.png" alt="Function iterating through the passwords" width="300" align="center">
 
 ###### Figure 5 - Function iterating through the passwords
 
 We iterate through the passwords and hash each one, then compare the hash to the one provided by the challenge until they match. Upon matching, we output the password onto the console for the user to type in when prompted.
 
-<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/flag.png" alt="Function iterating through the passwords" width="600" align="center">
+<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/flag.png" alt="Function iterating through the passwords" width="300" align="center">
 
 ###### Figure 6 - Acquiring the flag
 
