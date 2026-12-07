@@ -44,7 +44,7 @@ The hashing function uses **MD5** (Message-Digest Algorithm 5).
 
 The final function verifies the password, by comparing inputted password's hash to the one in the directory. If the hashes match, the inputted password is the key used to decrypt the flag.
 
-<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/password%20crack%205/images/open_file.png" alt="Loading dictionary.txt in the program" width="400" align="center">
+<img src="https://github.com/Daneyal-Bajwa/Writeups/blob/main/ctf/pw%20crack%205/images/open_file.png" alt="Loading dictionary.txt in the program" width="400" align="center">
 
 ###### Figure 4 - Loading dictionary.txt in the program
  
